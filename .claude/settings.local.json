@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from models import YOLOv11FoodDetection; print\\('Import successful'\\)\")",
+      "Bash(python -c \"from losses.food_loss import FoodDetectionLoss; print\\('Loss import successful'\\)\")",
+      "Bash(python -c ' *)",
+      "Bash(cd *)",
+      "Bash(pip show *)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('ablation/ablation_runner.py'\\).read\\(\\)\\); print\\('ablation_runner.py: OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('scripts/evaluate.py'\\).read\\(\\)\\); print\\('evaluate.py: OK'\\)\")"
+    ]
+  }
+}

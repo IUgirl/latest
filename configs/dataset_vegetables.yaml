@@ -1,0 +1,53 @@
+names:
+- almond
+- apple
+- asparagus
+- avocado
+- banana
+- beans
+- beet
+- bell pepper
+- blackberry
+- blueberry
+- broccoli
+- brussels sprouts
+- cabbage
+- carrot
+- cauliflower
+- celery
+- cherry
+- corn
+- cucumber
+- egg
+- eggplant
+- garlic
+- grape
+- green bean
+- green onion
+- hot pepper
+- kiwi
+- lemon
+- lettuce
+- lime
+- mandarin
+- mushroom
+- onion
+- orange
+- pattypan squash
+- pea
+- peach
+- pear
+- pineapple
+- potato
+- pumpkin
+- radish
+- raspberry
+- strawberry
+- tomato
+- vegetable marrow
+- watermelon
+nc: 47
+path: D:\trae_projects\yolov11\data\vegetables
+test: D:\trae_projects\yolov11\data\vegetables\test\images
+train: D:\trae_projects\yolov11\data\vegetables\train\images
+val: D:\trae_projects\yolov11\data\vegetables\val\images

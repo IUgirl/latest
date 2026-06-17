@@ -1,0 +1,65 @@
+classes:
+- apple
+- banana
+- beetroot
+- cabbage
+- capsicum
+- cauliflower
+- chilli pepper
+- corn
+- cucumber
+- eggplant
+- ginger
+- kiwi
+- lemon
+- lettuce
+- mango
+- onion
+- orange
+- pear
+- peas
+- pineapple
+- pomegranate
+- potato
+- raddish
+- soy beans
+- spinach
+- sweet potato
+- sweetpotato
+- tomato
+- watermelon
+data:
+  batch_size: 16
+  dataset_yaml: data/fruits_veg/data.yaml
+  num_workers: 16
+  test_path: data/fruits_veg/test
+  train_path: data/fruits_veg/train
+  val_path: data/fruits_veg/val
+loss:
+  assigner_topk: 13
+  box_weight: 2.0
+  cls_weight: 1.0
+  dfl_weight: 0.5
+  feat_align_weight: 0.05
+model:
+  backbone_pretrained: true
+  backbone_type: efficientnet_b2
+  img_size: 640
+  num_classes: 29
+  use_cbam: true
+  use_swin: true
+optimizer:
+  lr: 0.0005
+  momentum: 0.937
+  type: AdamW
+  weight_decay: 0.0005
+scheduler:
+  min_lr: 1.0e-06
+  type: cosine
+  warmup_epochs: 3
+training:
+  checkpoint_dir: weights
+  epochs: 100
+  log_dir: results/logs
+  patience: 15
+  save_interval: 5

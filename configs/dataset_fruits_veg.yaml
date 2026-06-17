@@ -1,0 +1,34 @@
+names:
+- apple
+- banana
+- beetroot
+- cabbage
+- capsicum
+- cauliflower
+- chilli pepper
+- corn
+- cucumber
+- eggplant
+- ginger
+- kiwi
+- lemon
+- lettuce
+- mango
+- onion
+- orange
+- pear
+- peas
+- pineapple
+- pomegranate
+- potato
+- raddish
+- soy beans
+- spinach
+- sweet potato
+- sweetpotato
+- tomato
+- watermelon
+nc: 29
+path: D:\Claud Code\yolov11\data\fruits_veg
+train: train/images
+val: val/images
